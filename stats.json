@@ -1,0 +1,27 @@
+{
+  "difficultyById": {},
+  "currentStreak": 1,
+  "todayCount": 1,
+  "todayProblems": [
+    "1. Two Sum"
+  ],
+  "lastSyncDate": "2026-12-29",
+  "maxStreak": 1,
+  "activityHistory": {
+    "2026-12-29": 1
+  },
+  "syncedProblems": {
+    "LeetCode_1._Two_Sum": true
+  },
+  "totalSolved": 1,
+  "difficultyCounts": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0,
+    "basic": 0,
+    "unrated": 0
+  },
+  "byLanguage": {
+    "C++": 1
+  }
+}
